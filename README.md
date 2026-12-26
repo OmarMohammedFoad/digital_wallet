@@ -1,17 +1,28 @@
-# digital_wallet
+# Digital Wallet
 
-A new Flutter project.
+Wallet that view transactions from different users 
+and send transaction to other users
+## Features
+- List all transactions
+- view the the total balance that one user has
+- transfer money to other user 
 
-## Getting Started
+## Requirements
+- Flutter 3.47.9
+- Node
+- NPM 
 
-This project is a starting point for a Flutter application.
+## How to run
 
-A few resources to get you started if this is your first Flutter project:
+### 1. Mock backend
+```bash
+npm run dev
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 2. Flutter app
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
