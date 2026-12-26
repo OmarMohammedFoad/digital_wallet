@@ -49,17 +49,17 @@ class BalanceHeader extends StatelessWidget {
             },
             style: FilledButton.styleFrom(
               minimumSize: const Size.fromHeight(48),
-              backgroundColor: Colors.red,
+              backgroundColor: Colors.white,
               foregroundColor: Colors.green,
               textStyle: const TextStyle(
                 fontSize: 16,
-                fontWeight: FontWeight.w600,
+                fontWeight: FontWeight.bold,
               ),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(14),
               ),
             ),
-            child: const Text('Send money'),
+            child: const Text('Send money',style: TextStyle(color:Colors.black),),
           ),
         ],
       ),
